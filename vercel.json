@@ -1,5 +1,16 @@
 {
-  "rewrites": [
+  "redirects": [
+    {
+      "source": "/audit-ia.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "demo.techrepaircontent.com"
+        }
+      ],
+      "destination": "https://www.techrepaircontent.com/audit-ia-gratuit",
+      "permanent": true
+    },
     {
       "source": "/",
       "has": [
@@ -8,10 +19,37 @@
           "value": "audit.techrepaircontent.com"
         }
       ],
-      "destination": "/audit-ia.html"
+      "destination": "https://www.techrepaircontent.com/audit-ia-gratuit",
+      "permanent": true
+    },
+    {
+      "source": "/((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "api.techrepaircontent.com"
+        }
+      ],
+      "destination": "https://www.techrepaircontent.com/",
+      "permanent": true
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "api.techrepaircontent.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
     {
       "source": "/relais.html",
       "headers": [

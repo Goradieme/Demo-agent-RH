@@ -58,7 +58,21 @@ const CORRECTIFS = {
   }
 };
 
+// L'outil est désormais servi depuis https://www.techrepaircontent.com/audit-ia-gratuit :
+// on autorise ce domaine à appeler la route (CORS), en plus des appels même-origine.
+const ORIGINES = ['https://www.techrepaircontent.com', 'https://techrepaircontent.com'];
+
 export default async function handler(req, res) {
+  const origine = req.headers.origin;
+  if (ORIGINES.includes(origine)) {
+    res.setHeader('Access-Control-Allow-Origin', origine);
+    res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  }
+  if (req.method === 'OPTIONS') {
+    return res.status(204).end();
+  }
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Méthode non autorisée' });
   }
