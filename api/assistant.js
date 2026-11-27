@@ -42,7 +42,7 @@ Vue d'ensemble : https://www.techrepaircontent.com/services
 - Personne ne peut garantir une position Google ou une citation par une IA : ne le promets jamais. Le SEO donne ses premiers signaux en général après 4 à 6 mois.
 
 # Outils gratuits
-- Audit IA gratuit d'une page : https://demo.techrepaircontent.com/audit-ia.html
+- Audit IA gratuit d'une page : https://www.techrepaircontent.com/audit-ia-gratuit
 - Démo d'agents IA par secteur : https://demo.techrepaircontent.com
 - Calculateur de temps perdu : https://www.techrepaircontent.com/calculateur-temps-perdu
 - Blog (SEO, IA, NIS2, DORA, facturation électronique, DSP3…) : https://www.techrepaircontent.com/blog
